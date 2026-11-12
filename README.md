@@ -11,7 +11,7 @@ Backend developer at **Posicube**, building enterprise AI RAG backend systems.
 
 **Outside of work**
 - Mentoring aspiring developers at KCCI (Korea Chamber of Commerce and Industry)
-- ✍️ Writing about what I build and learn on [Medium](https://medium.com/@evanbackeng)
+- ✍️ Writing about what I build and learn on [Personal Blog](https://evan-log.vercel.app/) and [Medium](https://medium.com/@evanbackeng)
 
 **Tech**: Java 17 · Spring Boot · MongoDB · Elasticsearch · Redis
 
