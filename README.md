@@ -23,3 +23,6 @@ Backend developer at **Posicube**, building enterprise AI RAG backend systems.
 |------|------|----------|--------------|
 | Company | 2025.12 ~ now | Backend Developer | POSICUBE |
 | Bootcamp | 2024.09 ~ 2025.03 | Shinhan SW Academy | Shinhan DS |
+
+### Algorithm
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jamm0316)](https://solved.ac/jamm0316/)
